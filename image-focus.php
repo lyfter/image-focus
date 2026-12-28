@@ -3,7 +3,7 @@
 Plugin Name: Image Focus
 Plugin URI: https://github.com/lyfter/image-focus
 Description: Image Focus is an image crop plugin where you can crop your images by focal point.
-Version: 1.0.0
+Version: 1.0.1
 Author: Lyfter
 Author URI: https://lyfter.nl/
 */
@@ -15,7 +15,7 @@ if (!defined('ABSPATH')) {
 } // Exit if accessed directly
 
 // Define multiple necessary constants
-define('IMAGEFOCUS_VERSION', '1.0.0');
+define('IMAGEFOCUS_VERSION', '1.0.1');
 define('IMAGEFOCUS_TEXTDOMAIN', 'image-focus');
 define('IMAGEFOCUS_LANGUAGES',plugin_dir_path(__FILE__) . '/languages/');
 
@@ -31,5 +31,7 @@ if (!class_exists(ImageFocus::class)) {
         wp_die('Please run "composer install" in plugin directory.');
     }
 }
+
+require_once IMAGEFOCUS_RESOURCES . 'helpers.php';
 
 new ImageFocus();

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ## Unreleased
 * Added partial support for WP Retina 2x plugin.
 
+## 1.0.1 - 2026-12-28
+### Fixed
+* Only load the helper functions when the plugin is active
+
 ## 0.9.2 - 2016-06-29
 * Fixed the fact that the image wouldn't be cropped if it one axis was exactly as big a the image.
 

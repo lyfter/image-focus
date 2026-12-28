@@ -17,10 +17,7 @@
   "autoload": {
     "psr-4": {
       "ImageFocus\\": "resources/"
-    },
-    "files": [
-      "resources/helpers.php"
-    ]
+    }
   },
   "require": {
     "php": ">=8.4"
